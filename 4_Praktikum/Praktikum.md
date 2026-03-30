@@ -1,4 +1,4 @@
-**Architektur eingebetteter Systemen**
+**Architektur eingebetteter Systeme**
 
 # Praktikum
 
@@ -11,26 +11,32 @@ Installieren Sie **einen** der folgenden Entwicklungsumgebungen:
 #### 1. EmBitz
 
 Nur Windows
+
 Download von LEA: [EmBitz_2.50](https://lea.hochschule-bonn-rhein-sieg.de/ilias.php?baseClass=ilrepositorygui&cmdNode=yw:nq&cmdClass=ilObjFileGUI&cmd=sendfile&ref_id=1538788)
+
 Herstellerseite: [www.embitz.org](https://www.embitz.org/)
 
 #### 2. STM32CubeIDE
 
 Window, Linux, iOS
+
 Download von LEA: [STM32CubeIDE](https://lea.hochschule-bonn-rhein-sieg.de/ilias.php?baseClass=ilrepositorygui&cmdNode=yw:nq&cmdClass=ilObjFileGUI&cmd=sendfile&ref_id=1132355)
+
 Herstellerseite: [www.st.com](https://www.st.com/)
 
 #### 3. µVision
 
 Nur Windows
+
 Download von LEA: [uVision-5.38](https://lea.hochschule-bonn-rhein-sieg.de/ilias.php?baseClass=ilrepositorygui&cmdNode=yw:nq&cmdClass=ilObjFileGUI&cmd=sendfile&ref_id=1479405)
+
 Herstellerseite: [www.keil.com](https://www.keil.com/) *(Registrierung erforderlich)*
 
 **Hinweise:**
 
-- Verwenden Sie als Zielverzeichnis NICHT das vorgeschlagene Verzeichnis, sondern C:\Bin\Keil_v5
+- Verwenden Sie als Zielverzeichnis NICHT das vorgeschlagene Verzeichnis, sondern `C:\Bin\Keil_v5`
 
-- Ggf müssen Sie manuell den Treiber für ST-Link installieren. Dieser sollte im Verzeichnis der µVision Installation ("C:\Bin\Keil_v5") verfügbar sein.
+- Ggf müssen Sie manuell den Treiber für ST-Link installieren. Dieser sollte im Verzeichnis der µVision Installation (`C:\Bin\Keil_v5`) verfügbar sein.
 
 #### Weitere Treiber und Tools
 
