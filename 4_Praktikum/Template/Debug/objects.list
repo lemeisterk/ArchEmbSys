@@ -1,0 +1,4 @@
+"./Lib/lcd.o"
+"./Lib/startup_stm32l100xc.o"
+"./Lib/system_stm32l1xx.o"
+"./Src/main.o"

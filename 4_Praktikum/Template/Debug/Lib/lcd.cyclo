@@ -1,0 +1,7 @@
+../Lib/lcd.c:22:13:PortSetMode	1
+../Lib/lcd.c:31:13:SPItransceive	5
+../Lib/lcd.c:55:13:SPIinit	1
+../Lib/lcd.c:93:13:writeCmd	1
+../Lib/lcd.c:107:13:writeDat	1
+../Lib/lcd.c:126:6:lcdInit	1
+../Lib/lcd.c:158:6:lcdPrintf	5
